@@ -1,0 +1,6 @@
+---
+- name: Restore Web Service using rollbacksvc2
+  hosts: webservers
+  become: true
+  roles:
+    - rollback-svc

@@ -1,0 +1,32 @@
+---
+- name: restore_internet.yml
+  hosts: all
+  become: true
+  tasks:
+    - name: 1) 방화벽 서비스 해제 - http
+      ansible.posix.firewalld:
+        service: http
+        permanent: true
+        immediate: true
+        state: disabled
+
+    - name: 2) 서비스 중지 및 비활성화 - httpd, firewalld
+      ansible.builtin.systemd:
+        name: "{{ item }}"
+        state: stopped
+        enabled: false
+      loop:
+        - httpd
+        - firewalld
+
+    - name: 3) 웹 파일 삭제 - /var/www/html/index.html
+      ansible.builtin.file:
+        path: /var/www/html/index.html
+        state: absent
+
+    - name: 4) 패키지 삭제 - httpd, firewalld
+      ansible.builtin.dnf:
+        name:
+          - httpd
+          - firewalld
+        state: absent

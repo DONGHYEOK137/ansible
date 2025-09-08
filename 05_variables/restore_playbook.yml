@@ -1,0 +1,45 @@
+- name: Play1 - 웹서버 설정
+  hosts: webserver
+  vars:
+    pkg_htt_web: httpd
+    pkg_https_web: mod_ssl
+    pkg_fw: firewalld
+    pkg_python: python3-PyMySQL
+    basedir: /var/www/html
+    indexfile: "{{ basedir }}/index.html"
+    svc_fw: firewalld
+    svc_web: httpd
+    fw_80: http
+    fw_8080: https
+  tasks:
+    - name: 1) 방화벽 제거 - {{ fw_80 }}, {{ fw_8080 }}
+      ansible.posix.firewalld:
+        service: "{{ item }}"
+        permanent: true
+        immediate: true
+        state: disabled
+      loop:
+        - "{{ fw_80 }}"
+        - "{{ fw_8080 }}"
+    - name: 2) 서비스 종료 - {{ svc_web }}, {{ svc_fw }}
+      ansible.builtin.systemd:
+        name: "{{ item }}"
+        state: stopped
+        enabled: false
+      loop:
+        - "{{ svc_web }}"
+        - "{{ svc_fw }}"
+    - name: 3) 설정 삭제 - /var/www/html/index.html
+      ansible.builtin.copy:
+        content: 'Test Web Page\n'
+        dest: "{{ indexfile }}"
+        mode: '0644'
+        state: absent
+
+    - name: 4) 패키지 삭제 - {{ pkg_htt_web }}, {{ pkg_https_web }}, {{ pkg_python }}
+      ansible.builtin.dnf:
+        name:
+          - "{{ pkg_htt_web }}"
+          - "{{ pkg_https_web }}"
+          - "{{ pkg_python }}"
+        state: absent

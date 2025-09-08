@@ -1,0 +1,6 @@
+hosts: targets
+vars:
+  timesync_ntp_servers:
+    - hostname: foo.example.com
+      iburst: true
+

@@ -1,0 +1,10 @@
+---
+- name: 모든 관리 대상 호스트 종료
+  hosts: all
+  become: true            # 🔑 루트 권한으로 실행
+  gather_facts: false     # 선택: 불필요하면 끄기
+  tasks:
+    - name: 모든 관리 대상 호스트 서버 종료
+      community.general.shutdown:
+        delay: 0
+      ignore_errors: true

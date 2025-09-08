@@ -1,0 +1,144 @@
+Sep  3 16:30:55 ansible4 polkitd[883]: Loading rules from directory /etc/polkit-1/rules.d
+Sep  3 16:30:55 ansible4 polkitd[883]: Loading rules from directory /usr/share/polkit-1/rules.d
+Sep  3 16:30:55 ansible4 polkitd[883]: Finished loading, compiling and executing 13 rules
+Sep  3 16:30:55 ansible4 polkitd[883]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Sep  3 16:30:55 ansible4 sshd[1016]: Server listening on 0.0.0.0 port 22.
+Sep  3 16:30:55 ansible4 sshd[1016]: Server listening on :: port 22.
+Sep  3 18:37:38 ansible4 sshd[1815]: Accepted publickey for ansible from 192.168.10.10 port 60030 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 18:37:38 ansible4 systemd[1819]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:37:38 ansible4 sshd[1815]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:37:39 ansible4 sudo[2038]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-mfzkpjwalyrfpkmcecdfrurozouizvcs ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892258.9452233-7564-39615648050967/AnsiballZ_setup.py'
+Sep  3 18:37:39 ansible4 sudo[2038]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:37:39 ansible4 sudo[2038]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:37:40 ansible4 sudo[2254]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-qfyaovmlomuxbpfqbhcbqhtyrhtxhbjc ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892260.130415-7592-181919711719419/AnsiballZ_dnf.py'
+Sep  3 18:37:40 ansible4 sudo[2254]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:37:44 ansible4 sudo[2254]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:37:44 ansible4 sudo[2560]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ffxrkqbnbdbmzkddxjwgufquxnfccrtb ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892264.5637937-7627-136644186023848/AnsiballZ_systemd.py'
+Sep  3 18:37:44 ansible4 sudo[2560]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:37:45 ansible4 sudo[2560]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:38:45 ansible4 sshd[1835]: Received disconnect from 192.168.10.10 port 60030:11: disconnected by user
+Sep  3 18:38:45 ansible4 sshd[1835]: Disconnected from user ansible 192.168.10.10 port 60030
+Sep  3 18:38:45 ansible4 sshd[1815]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 18:39:51 ansible4 sshd[2595]: Accepted publickey for ansible from 192.168.10.10 port 39726 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 18:39:51 ansible4 systemd[2599]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:39:51 ansible4 sshd[2595]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:39:51 ansible4 sudo[2818]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wslbdvnbjvcbhukjjtsvcoqwggupdnvc ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892391.2083597-7675-36488987763801/AnsiballZ_setup.py'
+Sep  3 18:39:51 ansible4 sudo[2818]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:39:52 ansible4 sudo[2818]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:39:52 ansible4 sudo[3033]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wgvztsngbkmelrwxlyxrapjpesdxgvct ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892392.329696-7704-210002997242540/AnsiballZ_dnf.py'
+Sep  3 18:39:52 ansible4 sudo[3033]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:39:53 ansible4 sudo[3033]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:39:53 ansible4 sudo[3210]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-tuwvmhkxvxtirfebodkpcclhadmrlfwz ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892393.3252168-7720-64419496409231/AnsiballZ_systemd.py'
+Sep  3 18:39:53 ansible4 sudo[3210]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:39:53 ansible4 sudo[3210]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:40:53 ansible4 sshd[2615]: Received disconnect from 192.168.10.10 port 39726:11: disconnected by user
+Sep  3 18:40:53 ansible4 sshd[2615]: Disconnected from user ansible 192.168.10.10 port 39726
+Sep  3 18:40:53 ansible4 sshd[2595]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 18:41:08 ansible4 sshd[3243]: Accepted publickey for ansible from 192.168.10.10 port 41536 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 18:41:08 ansible4 systemd[3247]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:41:08 ansible4 sshd[3243]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:41:08 ansible4 sudo[3466]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-yysdqywvrccdxszkttuksrjjvxngggtp ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892468.419252-7756-180584424985094/AnsiballZ_setup.py'
+Sep  3 18:41:08 ansible4 sudo[3466]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:41:09 ansible4 sudo[3466]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:41:09 ansible4 sudo[3681]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gqdgffxzffzapdthxyotwfplrdglwpbg ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892469.5432284-7785-17270786622912/AnsiballZ_dnf.py'
+Sep  3 18:41:09 ansible4 sudo[3681]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:41:10 ansible4 sudo[3681]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:41:10 ansible4 sudo[3858]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-bkdbbgopmqxlwqiyahnywmvkobnemvnl ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892470.5489428-7801-253887542394604/AnsiballZ_systemd.py'
+Sep  3 18:41:10 ansible4 sudo[3858]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:41:11 ansible4 sudo[3858]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:41:11 ansible4 sudo[4036]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wezkzzsepjaxaccylhdsmjohyivvsuag ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756892471.1258695-7801-252424322113593/AnsiballZ_systemd.py'
+Sep  3 18:41:11 ansible4 sudo[4036]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:41:11 ansible4 sudo[4036]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:42:11 ansible4 sshd[3263]: Received disconnect from 192.168.10.10 port 41536:11: disconnected by user
+Sep  3 18:42:11 ansible4 sshd[3263]: Disconnected from user ansible 192.168.10.10 port 41536
+Sep  3 18:42:11 ansible4 sshd[3243]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 18:51:26 ansible4 sshd[4161]: Accepted publickey for ansible from 192.168.10.10 port 47984 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 18:51:26 ansible4 systemd[4165]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:51:26 ansible4 sshd[4161]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:51:27 ansible4 sudo[4385]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gekbjtplokbmxrmyszvcsxdnlhdyjsrd ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893086.6516037-7892-106106648657815/AnsiballZ_setup.py'
+Sep  3 18:51:27 ansible4 sudo[4385]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:27 ansible4 sudo[4385]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:28 ansible4 sudo[4601]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-rdqsmzesnznyaazjculyrwzskqhejwty ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893087.7618318-7921-148767297976608/AnsiballZ_dnf.py'
+Sep  3 18:51:28 ansible4 sudo[4601]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:28 ansible4 sudo[4601]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:29 ansible4 sudo[4778]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gotrxsvarvrqditlkoejfhsyyadeyxmo ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893088.7720232-7937-167826627316573/AnsiballZ_systemd.py'
+Sep  3 18:51:29 ansible4 sudo[4778]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:29 ansible4 sudo[4778]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:29 ansible4 sudo[4956]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ztwjjmdvmsoxxbvzcxoyzefoqqchunva ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893089.3521585-7937-247216081248223/AnsiballZ_systemd.py'
+Sep  3 18:51:29 ansible4 sudo[4956]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:29 ansible4 sudo[4956]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:30 ansible4 sudo[5134]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-sybtbidixmqbrklrqogdwamucwovegyy ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893089.8000484-7953-208019472321421/AnsiballZ_stat.py'
+Sep  3 18:51:30 ansible4 sudo[5134]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:30 ansible4 sudo[5134]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:30 ansible4 sudo[5277]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-stdmzuuajsqpcgjcaomcuegtpvuplmsw ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893089.8000484-7953-208019472321421/AnsiballZ_copy.py'
+Sep  3 18:51:30 ansible4 sudo[5277]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:30 ansible4 sudo[5277]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:30 ansible4 sudo[5453]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-tglantroqfkcgaeduzpshzkbyhizteto ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893090.609662-7953-14456893978608/AnsiballZ_stat.py'
+Sep  3 18:51:30 ansible4 sudo[5453]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:30 ansible4 sudo[5453]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:31 ansible4 sudo[5596]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-shxxshilzhxggitdblfjzziolcqctjtu ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893090.609662-7953-14456893978608/AnsiballZ_copy.py'
+Sep  3 18:51:31 ansible4 sudo[5596]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:31 ansible4 sudo[5596]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:31 ansible4 sudo[5772]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ayseonpwerfyihynfmpztlzyghyzbabz ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893091.2500834-7953-118767640672309/AnsiballZ_stat.py'
+Sep  3 18:51:31 ansible4 sudo[5772]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:31 ansible4 sudo[5772]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:31 ansible4 sudo[5917]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-hoxcfcjjsmymurxwoeswmxyyhwrqhbtb ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893091.2500834-7953-118767640672309/AnsiballZ_copy.py'
+Sep  3 18:51:31 ansible4 sudo[5917]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:31 ansible4 sudo[5917]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:32 ansible4 sudo[6093]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-nipjbtxdbbenpaumlfixpjhwtxbekqer ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893091.9290478-8015-218489122480663/AnsiballZ_firewalld.py'
+Sep  3 18:51:32 ansible4 sudo[6093]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:32 ansible4 sudo[6093]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:32 ansible4 sudo[6270]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-rgkrabpsltltojlsblydqkwqcbkhdmzd ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893092.4534593-8015-243037313115321/AnsiballZ_firewalld.py'
+Sep  3 18:51:32 ansible4 sudo[6270]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:32 ansible4 sudo[6270]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:51:33 ansible4 sudo[6446]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ratggxxqydicxzbpbrnwdagbmlfazpce ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893092.915027-8031-37325160388616/AnsiballZ_systemd.py'
+Sep  3 18:51:33 ansible4 sudo[6446]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:51:34 ansible4 sudo[6446]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:52:34 ansible4 sshd[4182]: Received disconnect from 192.168.10.10 port 47984:11: disconnected by user
+Sep  3 18:52:34 ansible4 sshd[4182]: Disconnected from user ansible 192.168.10.10 port 47984
+Sep  3 18:52:34 ansible4 sshd[4161]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 18:59:44 ansible4 sshd[6668]: Accepted publickey for ansible from 192.168.10.10 port 51036 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 18:59:45 ansible4 systemd[6672]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:59:45 ansible4 sshd[6668]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 18:59:45 ansible4 sudo[6892]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-louwrbbmpqlppkuzwwhwzwbxkdcwxnwz ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893585.161249-8214-100501176110593/AnsiballZ_setup.py'
+Sep  3 18:59:45 ansible4 sudo[6892]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:46 ansible4 sudo[6892]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:46 ansible4 sudo[7107]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ufiribicwbdonjmqsodkbguxpxnivqqr ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893586.2978134-8243-150899784610157/AnsiballZ_firewalld.py'
+Sep  3 18:59:46 ansible4 sudo[7107]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:46 ansible4 sudo[7107]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:46 ansible4 sudo[7283]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-vetjudykpepshyfagzyvltgtezvpfceh ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893586.8286862-8243-70369533579445/AnsiballZ_firewalld.py'
+Sep  3 18:59:47 ansible4 sudo[7283]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:47 ansible4 sudo[7283]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:47 ansible4 sudo[7460]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-muqhrxpggioqqyifpmibrzrrmnwknwdh ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893587.3116484-8266-16622233204685/AnsiballZ_systemd.py'
+Sep  3 18:59:47 ansible4 sudo[7460]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:48 ansible4 sudo[7460]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:49 ansible4 sudo[7672]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-vwsvfrvaqictktjhnkuyhhecpaltbpay ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893589.0388107-8266-238722560164783/AnsiballZ_systemd.py'
+Sep  3 18:59:49 ansible4 sudo[7672]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:49 ansible4 sudo[7672]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:49 ansible4 sudo[7881]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-doeojwjnmentwcyffvciqpgmsvnavxdc ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893589.6440346-8293-73320063811988/AnsiballZ_file.py'
+Sep  3 18:59:49 ansible4 sudo[7881]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:49 ansible4 sudo[7881]: pam_unix(sudo:session): session closed for user root
+Sep  3 18:59:50 ansible4 sudo[8057]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-uerfxpuivpynkmduqzicimjqtmwxogwd ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756893590.0888374-8302-106255461907896/AnsiballZ_dnf.py'
+Sep  3 18:59:50 ansible4 sudo[8057]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 18:59:51 ansible4 sudo[8057]: pam_unix(sudo:session): session closed for user root
+Sep  3 19:00:51 ansible4 sshd[6689]: Received disconnect from 192.168.10.10 port 51036:11: disconnected by user
+Sep  3 19:00:51 ansible4 sshd[6689]: Disconnected from user ansible 192.168.10.10 port 51036
+Sep  3 19:00:51 ansible4 sshd[6668]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 20:00:31 ansible4 sshd[8364]: Accepted publickey for ansible from 192.168.10.10 port 38078 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 20:00:31 ansible4 systemd[8368]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:00:31 ansible4 sshd[8364]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:00:32 ansible4 sudo[8589]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-xmdfmnjjxyqyqoaatzbnsyftwoxzlfeb ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897231.849299-8583-121153704794338/AnsiballZ_setup.py'
+Sep  3 20:00:32 ansible4 sudo[8589]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:33 ansible4 sudo[8589]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:00:33 ansible4 sudo[8805]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ghkvdeviowbccnvukabjcjuwqbsbylsu ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897233.228699-8654-116085330491536/AnsiballZ_slurp.py'
+Sep  3 20:00:33 ansible4 sudo[8805]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:00:33 ansible4 sudo[8805]: pam_unix(sudo:session): session closed for user root
+Sep  3 20:01:33 ansible4 sshd[8386]: Received disconnect from 192.168.10.10 port 38078:11: disconnected by user
+Sep  3 20:01:33 ansible4 sshd[8386]: Disconnected from user ansible 192.168.10.10 port 38078
+Sep  3 20:01:33 ansible4 sshd[8364]: pam_unix(sshd:session): session closed for user ansible
+Sep  3 20:02:54 ansible4 sshd[8853]: Accepted publickey for ansible from 192.168.10.10 port 42906 ssh2: RSA SHA256:smsHFNzPHzD1pi8NZcVvPNz5LJRzI0uTyVzw8B7eqv4
+Sep  3 20:02:54 ansible4 systemd[8857]: pam_unix(systemd-user:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:02:54 ansible4 sshd[8853]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Sep  3 20:02:55 ansible4 sudo[9076]: ansible : TTY=pts/0 ; PWD=/home/ansible ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-scbyprcksaxfyegfdsrqqmksvngyrbxb ; /usr/bin/python3 /home/ansible/.ansible/tmp/ansible-tmp-1756897374.822301-8946-190968688339612/AnsiballZ_setup.py'
+Sep  3 20:02:55 ansible4 sudo[9076]: pam_unix(sudo:session): session opened for user root(uid=0) by ansible(uid=1001)
+Sep  3 20:02:55 ansible4 sudo[9076]: pam_unix(sudo:session): session closed for user root

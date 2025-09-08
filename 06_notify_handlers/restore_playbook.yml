@@ -1,0 +1,29 @@
+---
+- name: DB 설치 작업
+  hosts: databases
+  vars:
+    pkg_db:
+      - mariadb-server
+      - python3-PyMySQL
+    svc_db: mariadb
+    conf_get_url: 'http://control/my.cnf.standard'
+    conf_mysql: '/etc/my.cnf'
+  tasks:
+    ###############################################
+    # 1) DB 패키지 설치 - mariadb-server, python3-PyMySQL
+    # 2) DB 서비스 기동 - mariadb
+    # + DB 암호 설정(root/soldesk1., ALL)
+    # 3) ansible:/var/www/html/my.cnf.standard --get_url--> /etc/my.cnf
+    # + DB 서비스 재기동 
+    ###############################################
+    - name: 1) DB 서비스 중지
+      ansible.builtin.systemd:
+        name: "{{ svc_db }}"
+        state: stopped
+        enabled: false
+
+
+    - name: 2) DB 패키지 삭제
+      ansible.builtin.dnf:
+        name: "{{ pkg_db }}"
+        state: absent

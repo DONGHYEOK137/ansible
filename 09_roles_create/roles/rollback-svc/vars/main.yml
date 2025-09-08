@@ -1,0 +1,18 @@
+# ---
+# fw_svcs:
+#   - http
+#   - https
+
+# svcs:
+#   - httpd
+#   - firewalld
+
+# files:
+#   - /etc/httpd/conf.d/vhost.conf
+#   - /var/www/vhost
+
+# pkgs:
+#   - httpd
+#   - mod_ssl
+#   - firewalld
+
